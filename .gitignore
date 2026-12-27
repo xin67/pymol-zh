@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+dist/
+build/
+*.zip
+PyMOL中文插件-审查说明.md
